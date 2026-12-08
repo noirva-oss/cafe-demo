@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brew Lane | Cafe in Hazratganj, Lucknow</title>
+<meta name="description" content="Brew Lane is a cafe in Hazratganj, Lucknow. Coffee, all-day breakfast and desserts. Table booking on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b1c14;--mute:#7a6a5c;--cream:#fbf3e9;--card:#fffdfa;--line:#ecdfca;--rust:#b2502e;--rust2:#8f3c20;--olive:#5a6b3f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3,.logo{font-family:'DM Serif Display',serif;line-height:1.1}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{background:var(--ink);color:#f3e3d2;font-size:12.5px;text-align:center;padding:7px 14px}
+.top b{color:#e8a46f}
+header{position:sticky;top:0;z-index:30;background:rgba(251,243,233,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:34px;height:34px;border-radius:50%;background:var(--rust);display:grid;place-items:center;color:#fff;font-family:'DM Serif Display';font-size:17px;padding-bottom:2px}
+.brand span{font-family:'DM Serif Display';font-size:20px;line-height:1}
+.brand small{display:block;font-family:'DM Sans';font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:3px}
+nav ul{display:flex;align-items:center;gap:24px;list-style:none;font-size:14.5px;font-weight:500}
+nav a:hover{color:var(--rust)}
+.btn{display:inline-block;background:var(--rust);color:#fff;font-weight:600;font-size:15px;padding:13px 24px;border-radius:30px;transition:.18s;border:0;cursor:pointer}
+.btn:hover{background:var(--rust2)}
+.btn.sm{padding:9px 16px;font-size:13.5px}
+.btn.out{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.out:hover{background:var(--ink);color:#fff}
+.burger{display:none;background:none;border:0;padding:4px;cursor:pointer}
+.hero{padding:40px 0 54px}
+.hero .w{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.est{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,5.2vw,54px)}
+.hero h1 i{font-style:italic;color:var(--rust)}
+.hero p{color:var(--mute);font-size:17px;margin:18px 0 24px;max-width:480px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stars{margin-top:20px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+.stars b{color:var(--ink)}
+.stars svg{width:15px;height:15px;fill:#e0a33c}
+.hw{position:relative}
+.hw img{width:100%;height:430px;object-fit:cover;border-radius:16px}
+.tag{position:absolute;left:-14px;bottom:26px;background:var(--card);border:1px solid var(--line);padding:14px 18px;border-radius:12px;box-shadow:0 14px 34px rgba(43,28,20,.12)}
+.tag b{font-family:'DM Serif Display';font-size:19px;display:block}
+.tag span{font-size:12.5px;color:var(--mute)}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#f3e6d4}
+.strip .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 20px;font-size:13.5px;color:var(--mute)}
+.strip b{color:var(--ink);font-weight:600}
+section{padding:70px 0}
+.hd{max-width:600px;margin-bottom:34px}
+.hd .k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);font-weight:700;margin-bottom:10px}
+.hd h2{font-size:clamp(27px,3.8vw,38px)}
+.hd p{color:var(--mute);margin-top:10px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 24px}
+.mc h3{font-size:20px;margin-bottom:4px}
+.mc .for{font-size:12.5px;color:var(--olive);font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:14px}
+.mc ul{list-style:none}
+.mc li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.mc li:last-child{border:0}
+.mc li em{font-style:normal;color:var(--mute);font-size:12.5px;display:block}
+.mc li b{font-family:'DM Serif Display';font-size:16px;white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gal img{width:100%;height:230px;object-fit:cover;border-radius:14px}
+.rev{background:var(--ink);color:#f3e3d2}
+.rev h2{color:#fff}
+.rev .hd p{color:#c6b299}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rv div{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:24px}
+.rv p{font-size:15px;color:#efe1d2}
+.rv .who{margin-top:14px;font-size:13px;color:#c6b299}
+.rv .who b{display:block;color:#fff;font-size:14.5px;font-family:'DM Serif Display'}
+.rv .s{color:#e0a33c;letter-spacing:2px;font-size:13px;margin-bottom:10px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hrs{list-style:none;margin:16px 0 22px}
+.hrs li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrs li span{color:var(--mute)}
+.hrs li b{font-weight:600}
+.addr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.addr h3{font-size:19px;margin-bottom:10px}
+.addr p{color:var(--mute);font-size:15px;margin-bottom:18px}
+.offer{background:#f0e0c6;border-left:3px solid var(--rust);padding:18px 20px;border-radius:0 12px 12px 0;margin-top:20px}
+.offer b{font-family:'DM Serif Display';font-size:16px}
+.offer p{font-size:14px;color:var(--mute);margin-top:4px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.4)}
+.fab svg{width:29px;height:29px;fill:#fff}
+footer{background:#1f140d;color:#c6b299;padding:48px 0 22px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+footer h4{font-family:'DM Serif Display';color:#fff;font-size:17px;margin-bottom:12px}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{color:#e8a46f}
+.cp{border-top:1px solid #3a2a1d;margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px}
+.cp a{color:#e8a46f}
+@media(max-width:880px){
+.burger{display:block}
+nav ul{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:16px;background:var(--cream);padding:20px;border-bottom:1px solid var(--line)}
+nav ul.open{display:flex}
+.hero{padding:24px 0 36px}
+.hero .w,.visit{grid-template-columns:1fr;gap:24px}
+.hero p{font-size:15.5px;margin:12px 0 18px}
+.hw img{height:215px}
+.tag{left:10px;bottom:-16px;padding:11px 15px}
+.menu,.rv,.gal{grid-template-columns:1fr}
+.fg{grid-template-columns:1fr 1fr}
+section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+<div class="top">Open all days &nbsp;&bull;&nbsp; Kitchen open till 10:30 pm &nbsp;&bull;&nbsp; <b>Happy hours 4-6pm: flat 20% off coffee</b></div>
+
+<header><div class="w nav">
+<a href="#top" class="brand">
+<span class="mark">B</span>
+<span>Brew Lane<small>Hazratganj, Lucknow</small></span>
+</a>
+<nav>
+<button class="burger" aria-label="Menu" onclick="document.getElementById('m').classList.toggle('open')">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2b1c14" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+</button>
+<ul id="m" onclick="this.classList.remove('open')">
+<li><a href="#menu">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#visit">Visit us</a></li>
+<li><a class="btn sm" href="https://wa.me/919000000001?text=Hi%20Brew%20Lane%2C%20I%20want%20to%20book%20a%20table" target="_blank" rel="noopener">Book a table</a></li>
+</ul>
+</nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+<div>
+<div class="est">Cafe &amp; all-day breakfast &bull; since 2019</div>
+<h1>Good coffee, honest food, <i>no rush.</i></h1>
+<p>A neighbourhood cafe in Hazratganj. Come for the filter coffee, stay for the window seat. Table booking takes thirty seconds on WhatsApp.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/919000000001?text=Hi%20Brew%20Lane%2C%20I%20want%20to%20book%20a%20table" target="_blank" rel="noopener">Book a table</a>
+<a class="btn out" href="#menu">See the menu</a>
+</div>
+<div class="stars">
+<svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .9-5 4.8 1.2 7L12 18l-6.2 3.2L7 14.2 2 9.4l7-.9z"/></svg>
+<b>4.6 on Google</b> &bull; 402 reviews <span style="font-size:12px">(placeholder)</span>
+</div>
+</div>
+<div class="hw">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80" alt="Latte art on a wooden table at Brew Lane cafe">
+<div class="tag"><b>Open till 10:30 pm</b><span>Happy hours 4-6pm</span></div>
+</div>
+</div></div>
+
+<div class="strip"><div class="w">
+<span><b>Single-origin beans</b>, roasted every week</span>
+<span><b>Free wifi</b>, plug points at every table</span>
+<span><b>Pet friendly</b> outdoor seating</span>
+<span><b>Free parking</b> in the lane behind</span>
+</div></div>
+
+<section id="menu"><div class="w">
+<div class="hd">
+<div class="k">Menu</div>
+<h2>What people actually order here</h2>
+<p>Full menu is longer, this is the part regulars come back for.</p>
+</div>
+<div class="menu">
+<div class="mc">
+<h3>Coffee</h3>
+<div class="for">Hot &amp; cold</div>
+<ul>
+<li><span>Filter coffee<em>South Indian style</em></span><b>&#8377;99</b></li>
+<li><span>Cappuccino</span><b>&#8377;159</b></li>
+<li><span>Cold brew<em>18 hour steeped</em></span><b>&#8377;189</b></li>
+<li><span>Hazelnut latte, hot or iced</span><b>&#8377;209</b></li>
+<li><span>Affogato</span><b>&#8377;229</b></li>
+</ul>
+</div>
+<div class="mc">
+<h3>All-day breakfast</h3>
+<div class="for">11 am to close</div>
+<ul>
+<li><span>Masala omelette with toast</span><b>&#8377;189</b></li>
+<li><span>Classic eggs benedict</span><b>&#8377;299</b></li>
+<li><span>Belgian waffles, maple syrup</span><b>&#8377;259</b></li>
+<li><span>Avocado toast<em>Seasonal, ask availability</em></span><b>&#8377;279</b></li>
+<li><span>Paneer bhurji toast</span><b>&#8377;229</b></li>
+</ul>
+</div>
+<div class="mc">
+<h3>Mains</h3>
+<div class="for">Lunch &amp; dinner</div>
+<ul>
+<li><span>Peri peri pasta</span><b>&#8377;319</b></li>
+<li><span>Loaded nachos<em>Good for sharing</em></span><b>&#8377;269</b></li>
+<li><span>Grilled chicken sandwich</span><b>&#8377;249</b></li>
+<li><span>Margherita pizza, 9 inch</span><b>&#8377;299</b></li>
+<li><span>Soup of the day</span><b>&#8377;179</b></li>
+</ul>
+</div>
+<div class="mc">
+<h3>Desserts</h3>
+<div class="for">Made fresh daily</div>
+<ul>
+<li><span>Molten chocolate cake</span><b>&#8377;199</b></li>
+<li><span>New York cheesecake</span><b>&#8377;229</b></li>
+<li><span>Biscoff tiramisu</span><b>&#8377;249</b></li>
+<li><span>Churros with chocolate dip</span><b>&#8377;179</b></li>
+<li><span>Scoop of ice cream</span><b>&#8377;99</b></li>
+</ul>
+</div>
+</div>
+<div class="offer">
+<b>First time here? Show this page at the counter.</b>
+<p>Free regular coffee with any breakfast order above &#8377;250, valid Monday to Thursday.</p>
+</div>
+</div></section>
+
+<section id="gallery" style="background:#f3e6d4"><div class="w">
+<div class="hd">
+<div class="k">Gallery</div>
+<h2>A look inside</h2>
+<p>Sample photos for this demo. The real cafe's own photos would sit here.</p>
+</div>
+<div class="gal">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Coffee being poured">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Breakfast spread on a table">
+<img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80" alt="Dessert plate close up">
+</div>
+</div></section>
+
+<section class="rev" id="reviews"><div class="w">
+<div class="hd">
+<div class="k" style="color:#e8a46f">Reviews</div>
+<h2>What people wrote on Google</h2>
+<p>Sample reviews for this demo. The real cafe's own Google reviews would show here.</p>
+</div>
+<div class="rv">
+<div>
+<div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p>"Window seat on a Sunday morning, filter coffee and the eggs benedict. Came back three times in two weeks, that should tell you something."</p>
+<div class="who"><b>Kabir N.</b>Visited in November</div>
+</div>
+<div>
+<div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p>"Booked a table for six on WhatsApp, got a confirmation in two minutes. Food came out fast even on a Saturday evening."</p>
+<div class="who"><b>Priya D.</b>Visited in October</div>
+</div>
+<div>
+<div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p>"Good wifi, quiet corner table, nobody rushed me out after two hours of laptop work. The cold brew is genuinely strong."</p>
+<div class="who"><b>Arjun T.</b>Visited in September</div>
+</div>
+</div>
+</div></section>
+
+<section id="visit"><div class="w">
+<div class="visit">
+<div>
+<div class="hd" style="margin-bottom:0">
+<div class="k">Visit us</div>
+<h2>Timings and where to find us</h2>
+</div>
+<ul class="hrs">
+<li><span>Monday to Friday</span><b>8:00 am &ndash; 10:30 pm</b></li>
+<li><span>Saturday</span><b>8:00 am &ndash; 11:00 pm</b></li>
+<li><span>Sunday</span><b>9:00 am &ndash; 10:30 pm</b></li>
+</ul>
+<a class="btn" href="https://wa.me/919000000001?text=Hi%20Brew%20Lane%2C%20I%20want%20to%20book%20a%20table" target="_blank" rel="noopener">Book a table on WhatsApp</a>
+</div>
+<div class="addr">
+<h3>Brew Lane Cafe</h3>
+<p>12 Ashok Marg, Opposite GPO<br>Hazratganj<br>Lucknow 226001</p>
+<p style="margin-bottom:8px"><b style="color:var(--ink)">Phone</b><br>+91 90000 00001 (demo number)</p>
+<p style="margin-bottom:0"><b style="color:var(--ink)">Seating</b><br>42 indoor seats, 12 outdoor. Large groups, message ahead.</p>
+<div class="offer" style="margin-top:22px">
+<b>Running a bit late?</b>
+<p>We hold reserved tables for 20 minutes past the booked time.</p>
+</div>
+</div>
+</div>
+</div></section>
+</main>
+
+<a class="fab" href="https://wa.me/919000000001?text=Hi%20Brew%20Lane%2C%20I%20want%20to%20book%20a%20table" target="_blank" rel="noopener" aria-label="WhatsApp">
+<svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.39c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43-.14 0-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+</a>
+
+<footer><div class="w">
+<div class="fg">
+<div>
+<div class="brand" style="color:#fff"><span class="mark">B</span><span style="color:#fff">Brew Lane<small style="color:#c6b299">Hazratganj, Lucknow</small></span></div>
+<p style="margin-top:14px;max-width:270px">A neighbourhood cafe. Coffee, all-day breakfast and desserts, table booked on WhatsApp.</p>
+</div>
+<div>
+<h4>Menu</h4>
+<ul>
+<li><a href="#menu">Coffee</a></li>
+<li><a href="#menu">Breakfast</a></li>
+<li><a href="#menu">Mains</a></li>
+<li><a href="#menu">Desserts</a></li>
+</ul>
+</div>
+<div>
+<h4>Contact</h4>
+<ul>
+<li><a href="https://wa.me/919000000001" target="_blank" rel="noopener">WhatsApp us</a></li>
+<li>+91 90000 00001</li>
+<li>Ashok Marg, Hazratganj</li>
+<li>Open all days</li>
+</ul>
+</div>
+</div>
+<div class="cp">
+<span>&copy; 2026 Brew Lane Cafe. Demo site, not a real business.</span>
+<span>Website by <a href="https://noirva-oss.github.io" target="_blank" rel="noopener">Noirva</a></span>
+</div>
+</div></footer>
+</body>
+</html>
+``````artifact
+<!-- title: Forge Fitness - Demo Site by Noirva -->
+<!-- type: html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge Fitness | Strength Coaching, Gomti Nagar, Lucknow</title>
+<meta name="description" content="Forge Fitness is a strength and fat-loss coaching studio in Gomti Nagar, Lucknow. 1-on-1 and small group training. Book a free trial on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111314;--mute:#777e86;--bg:#f4f5f1;--card:#fff;--line:#e2e4de;--lime:#c7f23e;--limeD:#9bc421;--navy:#1b2a1f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3,.logo{font-family:Oswald,sans-serif;line-height:1.08;text-transform:uppercase;letter-spacing:.01em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{background:var(--ink);color:#e8f5c0;font-size:12.5px;text-align:center;padding:7px 14px;font-weight:600;letter-spacing:.03em}
+.top b{color:var(--lime)}
+header{position:sticky;top:0;z-index:30;background:rgba(244,245,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:34px;height:34px;border-radius:9px;background:var(--ink);display:grid;place-items:center;color:var(--lime);font-family:Oswald;font-weight:700;font-size:17px}
+.brand span{font-family:Oswald;font-weight:700;font-size:19px;line-height:1}
+nav ul{display:flex;align-items:center;gap:24px;list-style:none;font-size:14.5px;font-weight:600}
+nav a:hover{color:var(--limeD)}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;font-size:15px;padding:13px 24px;border-radius:6px;transition:.18s;border:0;cursor:pointer;text-transform:uppercase;letter-spacing:.02em}
+.btn:hover{background:var(--limeD)}
+.btn.sm{padding:9px 16px;font-size:13px}
+.btn.out{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.out:hover{background:var(--ink);color:#fff}
+.burger{display:none;background:none;border:0;padding:4px;cursor:pointer}
+.hero{padding:40px 0 54px}
+.hero .w{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.est{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--limeD);font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,5.4vw,56px)}
+.hero h1 span{color:var(--limeD)}
+.hero p{color:var(--mute);font-size:17px;margin:18px 0 24px;max-width:480px;text-transform:none;font-family:Inter}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stars{margin-top:20px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px;text-transform:none;font-family:Inter}
+.stars b{color:var(--ink)}
+.stars svg{width:15px;height:15px;fill:#e0a33c}
+.hw{position:relative}
+.hw img{width:100%;height:430px;object-fit:cover;border-radius:10px;filter:contrast(1.05)}
+.tag{position:absolute;left:-14px;bottom:26px;background:var(--ink);color:#fff;padding:14px 18px;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.tag b{font-family:Oswald;font-size:19px;display:block;color:var(--lime)}
+.tag span{font-size:12.5px;color:#b7bdb0;t
